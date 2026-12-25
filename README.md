@@ -11,9 +11,9 @@ I built this as a beginner cyber security project to practice python, regular ex
 -lists the most targeted accounts 
 
 ## How to run it 
-1. Make sure Python3 is installed
-2. Download 'parse_logs.py' and 'sample.log' into the same folder.
-3. open a terminal in that folder and run: Python3 parse_logs.py
+1. Make sure Python3 is installed.
+2. Download or clone this repository.
+3. open a terminal in the 'logproject' folder and run: python3 parse_logs.py
 
  ## Example output 
 
